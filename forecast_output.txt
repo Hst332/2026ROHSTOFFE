@@ -1,11 +1,11 @@
-Run time (UTC): 2026-12-21 14:28:49
+Run time (UTC): 2026-12-22 13:37:40
 ==========================================================================================================================================================================
 ASSET         CLOSE     SCORE   SIGNAL       1-5D      2-3W      GPT 1-5D   GPT 2-3W   FINAL           DATA_OK  LAST_BAR_UTC        AGE_s  AGE_h  ROWS  NAN_LAST  STALE  ZUSATZINFO
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-GOLD          3639.8    0.522   NO_TRADE   -0.0263  0.0033   Neutral   Neutral    NO_TRADE         True    2026-12-21        52128  14.48   128         0      0  Score unter Gold-Entry
-SILVER          42.5    0.556   NO_TRADE   -0.0101  -0.0068  Neutral   Neutral    NO_TRADE         True    2026-12-21        52128  14.48   128         0      0  Score unter Silver-Entry
-NATURAL GAS      3.5    0.439   TRADE      -0.0919  0.0037   Neutral   Neutral    SHORT            True    2026-12-21        52128  14.48   128         0      0  Gas SHORT-Regel
-COPPER           5.5    0.580   TRADE      0.0481   -0.0015  Neutral   Neutral    LONG             True    2026-12-21        52129  14.48   128         0      0  Copper-Regel aktiv
+GOLD          3601.7    0.401   NO_TRADE   -0.0102  -0.0211  Neutral   Neutral    NO_TRADE         True    2026-12-22        49059  13.63   129         0      0  Score unter Gold-Entry
+SILVER          41.2    0.409   NO_TRADE   -0.0038  -0.0681  Neutral   Neutral    NO_TRADE         True    2026-12-22        49059  13.63   129         0      0  Score unter Silver-Entry
+NATURAL GAS      3.6    0.519   NO_TRADE   -0.0829  0.0062   Neutral   Neutral    NO_TRADE         True    2026-12-22        49059  13.63   129         0      0  Gas Neutralzone
+COPPER           5.4    0.518   NO_TRADE   0.0411   -0.0272  Neutral   Neutral    NO_TRADE         True    2026-12-22        49060  13.63   129         0      0  Score unter Copper-Entry
 ==========================================================================================================================================================================
 
 SIGNAL ACCURACY (EVALUATED TRADES) – Horizon: 5 Trading Days
